@@ -149,6 +149,12 @@ a:focus-visible {
     color: var(--muted);
 }
 
+.poem-date {
+    text-align: right;
+    font-style: italic;
+    margin-top: 1.5em;
+}
+
 video, img {
     max-width: 100%;
     height: auto;
